@@ -20,4 +20,5 @@ https://drive.google.com/open?id=1hEQAUmFZDJ3ylyEC8S2OrFNIUVAi2HrbkL3zLKg7HYQ
 A GitHub repository was created and we went through the code to locate where and how Slow-Start has been implemented. We also read through the coding guidelines of ns-3.
 
 **Week 2 (March 7 - March 14)**
+
 Went through the directory structure of ns3 and installed ns3. Tried to locate where slow-start has been implemented.
