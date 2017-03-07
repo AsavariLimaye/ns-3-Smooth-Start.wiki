@@ -7,7 +7,8 @@
 **Mentor**  : Mohit P. Tahiliani  
 **Abstract**: Smooth start is a variant of Slow Start which provides a smooth transition between the exponential and linear growth phases of TCP congestion window. It attempts to reduce the number of dropped packets and reduce burst flows. It makes the transition between Slow start and Congestion Avoidance phases less abrupt. In this work, we plan to implement Smooth Start mechanism in ns-3.  
 **Reference**: A Simple Refinement of Slow-start of TCP Congestion Control
- 
+ieeeexplore.ieee.org/abstract/document/860615/ 
+
 ## Weekly Progress  
   
 **Week1 (February 28 - March 6)**  
