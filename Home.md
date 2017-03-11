@@ -22,7 +22,7 @@ A GitHub repository was created and we went through the code to locate where and
 
 **Week 2 (March 7 - March 14)**
 
-Met Prof. Mohit P Tahiliani and discussed the changes that would be required in the tcp files.Went through the directory structure of ns3 and installed ns3. Tried to locate where slow-start has been implemented. Slow-Start and Congestion Avoidance algorithms have been defined in /src/internet/model/tcp-congestion-ops.h and implemented in /src/internet/model/tcp-congestion-ops.cc as a function of class TcpNewReno.  
+Met Prof. Mohit P Tahiliani and discussed the changes that would be required in the tcp files.Went through the directory structure of ns3 and installed ns3. Tried to locate where slow-start has been implemented. Slow-Start and Congestion Avoidance algorithms have been declared in /src/internet/model/tcp-congestion-ops.h and defined in /src/internet/model/tcp-congestion-ops.cc as a function of class TcpNewReno.  
 
 Smooth-Start takes two parameters- grain number (k) and depth (d) which need to be set manually.  
 
