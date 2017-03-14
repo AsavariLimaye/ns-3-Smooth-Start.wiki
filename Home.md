@@ -35,12 +35,10 @@ Smooth-Start takes two parameters- grain number (k) and depth (d) which need to 
     On arrival of every acknowledgement    
     if(cwnd < smsthresh)  
         using SlowStart, cwnd = cwnd + 1  
-    else if(cwnd >= smsthresh and cwnd <= ssthresh) 
+    else 
         segments_ackd = segments_ackd + 1  
         if( segments_ackd = ack_threshold)  
             cwnd = cwnd + 1  
             ack_threshold = ack_threshold + 1  
             Set segments_ackd = 0  
-    else
-        using CongestionAvoidance, cwnd = cwnd + 1/cwnd
     
