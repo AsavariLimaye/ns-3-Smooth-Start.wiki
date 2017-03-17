@@ -42,3 +42,8 @@ Smooth-Start takes two parameters- grain number (k) and depth (d) which need to 
             ack_threshold = ack_threshold + 1  
             Set segments_ackd = 0  
     
+**Week 2 (March 15 - March 22)**
+
+Modified SlowStart function in /src/internet/model/tcp-congestion-ops.h to include Smooth-Start. Tested the results of Smooth-Start by plotting the graph of cWnd vs time using fifth.cc. We got the same graphs as SlowStart because SlowStart is never called again as the packet drops are not due to timeout. In the initial SlowStart phase, ssThresh has a large value and hence smsThresh has a large value. So, cwnd never increases beyond smsThresh and hence Smooth-Start phase is not entered. 
+
+We plan to discuss this with Prof. Mohit P Tahiliani.
