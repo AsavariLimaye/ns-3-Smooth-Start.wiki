@@ -49,9 +49,13 @@ Modified SlowStart function in /src/internet/model/tcp-congestion-ops.h to inclu
 We plan to discuss this with Prof. Mohit P Tahiliani.
 
 **Week 4 (March 23-30)**
+
 Implemented a new child class of TcpNewReno called SmoothStart in the file tcp-congestion-ops. Overrode the function SlowStart of TcpNewReno in this class to follow the SmoothStart Algortihm. IncreaseWindow in TcpNewReno contains an instance of the SmoothStart class.
 
+Also created flowmonitor files which show that smooth start reduces the number of packet drops compared to smooth start. Enabled creation of pcap files and analyzed the output using Wireshark.
+
 **Week 5 (March 31-April 7)**
+
 Moved implementation of the class SmoothStart into a new file smooth-start.h and smooth-start.cc. Modified internet-module and the wscript to include these two files. Removed all modifications to the files tcp-socket-base.h,tcp-socket-base.cc, tcp-congestion-ops.h and tcp-congestion-ops.cc. All parameters of SmoothStart were moved to the new files. tcp-variants-comparison.cc was modified to use SmoothStart instead of TcpNewReno. New branch was created from master and only the two new files and modified wscript and internet-module were added to ensure that other files are unmodified. 
 
 Bug in the implementation of the algorithm was fixed.
