@@ -59,3 +59,13 @@ Also created flowmonitor files which show that smooth start reduces the number o
 Moved implementation of the class SmoothStart into a new file smooth-start.h and smooth-start.cc. Modified internet-module and the wscript to include these two files. Removed all modifications to the files tcp-socket-base.h,tcp-socket-base.cc, tcp-congestion-ops.h and tcp-congestion-ops.cc. All parameters of SmoothStart were moved to the new files. tcp-variants-comparison.cc was modified to use SmoothStart instead of TcpNewReno. New branch was created from master and only the two new files and modified wscript and internet-module were added to ensure that other files are unmodified. 
 
 Bug in the implementation of the algorithm was fixed.
+
+**Week 6 (April 8-April 15)**
+
+Compared the percentage of packed drops and throughput in case of Smooth Start and Slow Start.
+
+Percentage of packet drops in case of Smooth Start is 4.449%.
+Percentage of packet drops in case of Slow Start is 4.711%.
+
+Throughput in case of Smooth Start is 0.0553007 Mbps.
+Throughput in case of Slow Start is 0.06349 Mbps.
