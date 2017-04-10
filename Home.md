@@ -64,8 +64,6 @@ Bug in the implementation of the algorithm was fixed.
 
 Compared the percentage of packed drops and throughput in case of Smooth Start and Slow Start.
 
-Percentage of packet drops in case of Smooth Start is 4.449%.
-Percentage of packet drops in case of Slow Start is 4.711%.
+Percentage of packet drops in case of Smooth Start is 4.449% and in case of Slow Start is 4.711%.
 
-Throughput in case of Smooth Start is 0.0553007 Mbps.
-Throughput in case of Slow Start is 0.06349 Mbps.
+Throughput in case of Smooth Start is 0.0553007 Mbps and in case of Slow Start is 0.06349 Mbps.
